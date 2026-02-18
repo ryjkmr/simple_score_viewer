@@ -2,6 +2,8 @@
 
 PDF楽譜の表示を目的として、機能を絞って、シンプルな使い勝手を実現したPDFビューワーです。
 
+https://ryjkmr.com/simple-score-viewer
+
 Mac専用です。
 
 ## 機能
